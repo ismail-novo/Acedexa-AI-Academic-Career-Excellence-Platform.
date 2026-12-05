@@ -1,115 +1,38 @@
-### Acedexa-AI-Aceademic-Carrer-Exellence-Platform
+## 🐍 Latest Python Version
 
-Acadexa AI includes a dedicated **Brain Training & Cognitive Arena** designed to support
-students' cognitive development alongside their academic and career growth.
+Acadexa AI is also available in a Python desktop application version, bringing academic intelligence and career guidance features into a standalone desktop experience.
 
-Instead of treating educational games as simple entertainment, Acadexa uses structured
-cognitive activities to provide measurable performance data related to logical reasoning,
-problem-solving, pattern recognition, memory, concentration, decision-making, planning,
-and strategic thinking.
+### Key Features
+- **Adaptive Quiz Engine:** Interactive quizzes to evaluate student knowledge.
+- **Interactive Dashboard:** Visual representation of student performance and progress.
+- **Smart Routine Generator:** Personalized study routine generation.
+- **Quiz Result Analysis:** Performance tracking and result summaries.
+- **Offline Support:** Access selected features without requiring a continuous internet connection.
 
-### 🎯 Objectives
+### Screenshots
 
-The Cognitive Arena aims to:
+| Feature | Preview |
+|---|---|
+| Interactive Dashboard | `Python-Version/Screensorts/InteractiveDashboard.png` |
+| Adaptive Quiz Engine | `Python-Version/Screensorts/AdaptiveQuizEngine.png` |
+| Quiz Result | `Python-Version/Screensorts/QuizResult.png` |
+| Smart Routine Generator | `Python-Version/Screensorts/RoutineGenerator.png` |
 
-- Improve logical reasoning and analytical thinking
-- Develop problem-solving ability
-- Strengthen pattern recognition
-- Improve concentration and attention
-- Develop strategic planning and decision-making
-- Encourage algorithmic thinking
-- Track cognitive performance over time
-- Identify areas of cognitive strength and weakness
-- Recommend suitable cognitive activities based on performance
+### How to Run
 
-### 🎮 Available Cognitive Games
+1. Install Python 3.
+2. Clone or download this repository.
+3. Open the `Python-Version` folder.
+4. Run the appropriate Python file:
 
-| Game | Primary Cognitive Skills |
-|------|--------------------------|
-| ♟️ Chess | Strategic thinking, planning, prediction, decision-making |
-| 🔢 Sudoku | Logical reasoning, deduction, concentration |
-| 💣 Minesweeper | Logical deduction, probability, risk analysis |
-| 🔢 2048 | Planning, pattern recognition, decision-making |
-| ♛ N-Queens | Algorithmic thinking, constraint solving, problem-solving |
-| 🗼 Tower of Hanoi | Recursive thinking, planning, algorithmic reasoning |
-| 🧩 Mastermind | Deduction, hypothesis testing, logical elimination |
-| 🖼️ Nonogram | Pattern recognition, logical deduction |
-| 🔴 Connect Four | Prediction, strategy, planning |
-| 🧊 Rubik's Cube | Spatial reasoning, visualization, pattern recognition |
+```bash
+python AcadexaAI_Offline_Code_Quiz.py
+```
 
-### ⚙️ How It Works
+**Note:** Check the project README inside `Python-Version` for version-specific requirements and setup instructions.
 
-The Cognitive Arena follows a continuous assessment and development cycle:
+### Project Versions
+- Previous Version: See the existing project files and documentation.
+- Python Desktop Version: `Python-Version/`
 
-**Game Selection**
-→ **Cognitive Challenge**
-→ **Gameplay**
-→ **Performance Analysis**
-→ **Cognitive Assessment**
-→ **Weak Area Detection**
-→ **Personalized Recommendation**
-→ **Progress Tracking**
-
-Each activity records relevant performance information such as:
-
-- Score
-- Accuracy
-- Completion time
-- Number of mistakes
-- Attempts
-- Difficulty level
-- Hint usage
-- Response time
-- Success/failure
-- Performance history
-- Improvement over time
-
-### 📊 Cognitive Performance Analysis
-
-Acadexa analyzes gameplay data to estimate performance across different cognitive
-dimensions, including:
-
-- **Logical Reasoning**
-- **Problem Solving**
-- **Pattern Recognition**
-- **Memory**
-- **Attention & Concentration**
-- **Decision Making**
-- **Strategic Thinking**
-- **Spatial Reasoning**
-- **Planning**
-- **Algorithmic Thinking**
-
-The system can maintain a cognitive progress history instead of evaluating the student
-from a single game session.
-
-### 🤖 Personalized Brain Training
-
-The system can adapt cognitive activities according to the student's previous
-performance.
-
-### 🤖 Personalized Brain Training
-
-The system can adapt cognitive activities according to the student's previous performance.
-
-### Project Architecture
-
-![Project Workflow](Screensorts/WorkFlow.png)
-
-### Project Screenshots
-
-#### Dashboard
-
-![Interactive Dashboard](Screensorts/InteractiveDashboard.png)
-
-#### Routine Generator
-
-![Smart Routine Generator](Screensorts/SmartRoutineGenerator.png)
-
-#### Quiz Test
-
-![Adaptive Quiz Engine](Screensorts/AdaptiveQuizEngine.png)
-
-#### Quiz Result
-
-![Quiz Result](Screensorts/QuizResult.png)
+This project is continuously evolving with new features and improvements.
